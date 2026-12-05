@@ -100,7 +100,7 @@ export default function RecoverySuccess() {
           justifyContent: 'center',
         }}>
           <Link
-            href="https://wa.me/message/BPNJE7CPON3OJ1"
+            href="/whatsapp"
             target="_blank"
             style={{
               display: 'inline-flex',

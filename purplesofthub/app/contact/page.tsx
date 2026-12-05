@@ -37,9 +37,11 @@ const contactInfoItems: ContactInfoItem[] = [
   {
     icon: <TelegramIcon />,
     label: "Telegram Support",
-    value: "@PurpleSofthubsupport",
-    href: "https://t.me/PurpleSofthubsupport",
+    value: "@PurpleSoftHubSupport",
+    href: "/telegram",
   },
+  { icon: "☎", label: "WhatsApp Support", value: "Chat with our team", href: "/whatsapp" },
+  { icon: "🔒", label: "Signal Support", value: "Private messaging", href: "/signal" },
   { icon: "⏰", label: "Response Time", value: "Within 24 hours" },
 ];
 

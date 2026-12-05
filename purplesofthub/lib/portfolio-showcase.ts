@@ -121,7 +121,7 @@ export const SERVICE_HREFS: Record<string, string> = {
   'Marketing': '/services/facebook-and-instagram-ads',
 }
 
-export const WHATSAPP_URL = 'https://wa.me/qr/L36LMHQ4RLP2B1'
+export const WHATSAPP_URL = '/whatsapp'
 
 export function recommendedServicesFor(category: string | null, deliverables: string[] = []): string[] {
   const cat = (category || '').toLowerCase()

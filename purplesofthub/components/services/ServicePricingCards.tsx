@@ -290,7 +290,7 @@ export default function ServicePricingCards({
             {/* CTA Button */}
             {plan.isCustom ? (
               <a
-                href={`https://wa.me/2348167593393?text=Hi! I'm interested in ${service.name} - ${plan.name} plan`}
+                href="/whatsapp"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

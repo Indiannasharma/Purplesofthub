@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 
-const TELEGRAM_LINK = 'https://t.me/PurpleSofthubsupport'
+const TELEGRAM_LINK = '/telegram'
 
 export default function TelegramButton() {
   const [hovered, setHovered] = useState(false)

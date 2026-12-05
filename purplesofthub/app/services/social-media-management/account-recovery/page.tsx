@@ -825,7 +825,7 @@ export default function AccountRecoveryPage() {
 
             {/* WhatsApp help */}
             <Link
-              href="https://wa.me/message/BPNJE7CPON3OJ1"
+              href="/whatsapp"
               target="_blank"
               style={{ display: 'flex', alignItems: 'center', gap: '12px', background: 'rgba(37,211,102,0.08)', border: '1px solid rgba(37,211,102,0.2)', borderRadius: '16px', padding: '16px', textDecoration: 'none', transition: 'all 0.2s' }}
               className="dark:bg-green-900/10 dark:border-green-800/30 hover:bg-green-50 dark:hover:bg-green-900/20"

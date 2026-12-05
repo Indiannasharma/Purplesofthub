@@ -40,8 +40,8 @@ PurpleSoftHub services and starting prices:
 
 Process: discovery, strategy, design, build, launch, support.
 Primary contact: hello@purplesofthub.com.
-Telegram support: https://t.me/PurpleSofthubsupport.
-WhatsApp support: https://wa.me/qr/L36LMHQ4RLP2B1.
+Telegram support: https://www.purplesofthub.com/telegram.
+WhatsApp support: https://www.purplesofthub.com/whatsapp.
 `
 
 const SHARED_RULES = `

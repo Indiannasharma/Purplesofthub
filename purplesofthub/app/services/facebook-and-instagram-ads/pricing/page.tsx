@@ -151,7 +151,7 @@ export default function FacebookAdsPricingPage() {
                 </button>
               </Link>
               <a
-                href="https://wa.me/2348167593393"
+                href="/whatsapp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="whatsapp-cta-btn-pricing"

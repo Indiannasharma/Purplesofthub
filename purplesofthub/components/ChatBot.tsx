@@ -14,8 +14,8 @@ import {
 import { useTheme } from '@/context/ThemeContext'
 import type { NovaMode, NovaUiMessage } from '@/lib/nova'
 
-const WHATSAPP_LINK = 'https://wa.me/qr/L36LMHQ4RLP2B1'
-const TELEGRAM_LINK = 'https://t.me/PurpleSofthubsupport'
+const WHATSAPP_LINK = '/whatsapp'
+const TELEGRAM_LINK = '/telegram'
 
 type Visitor = {
   name: string
